@@ -1,0 +1,67 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+body{
+    height:100vh;
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+.container{
+    height:60%;
+    width:80%;
+    border:2px solid red;
+    position:relative;
+    overflow:hidden;
+    background-image:url("road.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.player{
+    height:100px;
+    width:80px;
+    position:absolute;
+    bottom:0px;
+    left:5%;
+   
+}
+.jump{
+    animation:1.5s jmp;
+}
+@keyframes jmp{
+    50%{
+        bottom:90px;
+    }
+    60%{
+        bottom:90px;
+    }
+}
+.obstacle{
+    height:20px;
+    width:140px;
+    position:absolute;
+    bottom:0px;
+    left:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.start{
+    animation:3s obs linear infinite;
+}
+@keyframes obs{
+    100%{
+        left:-140px;
+    }
+}
+.run{
+    height:110px;
+    width:120px;
+}
+.car{
+    height:170px;
+    width:170px;
+}
